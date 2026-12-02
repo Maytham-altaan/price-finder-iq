@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+.wrap { max-width: 640px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; margin-bottom: 4px; }
+.sub { color: #94a3b8; margin-top: 0; }
+form { display: grid; gap: 12px; margin: 20px 0; }
+label { display: grid; gap: 6px; font-size: 0.95rem; color: #cbd5e1; }
+input[type="text"], input[type="url"], input[type="file"] {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #e2e8f0;
+  font-size: 1rem;
+}
+button {
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #22c55e;
+  color: #052e16;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover { background: #4ade80; }
+#demo-banner {
+  background: #422006;
+  border: 1px solid #a16207;
+  color: #fde68a;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+#demo-banner code { background: #1e293b; padding: 1px 6px; border-radius: 5px; }
+#status { margin: 12px 0 4px; font-weight: 600; }
+#notes { color: #fbbf24; font-size: 0.9rem; margin-bottom: 8px; }
+#results { list-style: none; padding: 0; display: grid; gap: 12px; }
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.card .price { font-size: 1.25rem; font-weight: 800; color: #4ade80; }
+.card .title { margin: 6px 0; }
+.card .source { color: #94a3b8; font-size: 0.85rem; }
+.card a { color: #60a5fa; font-size: 0.9rem; }
+.badge {
+  background: #7c3aed;
+  color: #fff;
+  border-radius: 6px;
+  padding: 1px 8px;
+  font-size: 0.75rem;
+  margin-inline-start: 6px;
+}
